@@ -8,3 +8,12 @@ module "vpc" {
   app_subnets    = ["10.0.11.0/24", "10.0.12.0/24"]
   db_subnets     = ["10.0.21.0/24", "10.0.22.0/24"]
 }
+
+module "web" {
+  source = "../../modules/web"
+
+  name              = "nairacart-dev"
+  vpc_id            = module.vpc.vpc_id
+  public_subnet_ids = module.vpc.public_subnet_ids
+  app_subnet_ids    = module.vpc.app_subnet_ids
+}

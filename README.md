@@ -1,6 +1,6 @@
 # NairaCart infrastructure
 
-**Started:** December 24, 2026 · **Last updated:** December 24, 2026
+**Started:** December 24, 2026 · **Last updated:** December 26, 2026
 
 The AWS infrastructure for NairaCart, a fictional Nigerian online store, built with Terraform.
 
@@ -11,8 +11,8 @@ This is the first of three NairaCart projects. The app pipeline and the move to 
 | Part | Status |
 | --- | --- |
 | Remote state in S3 with locking | Done |
-| Network across two availability zones | Planned |
-| Load balancer and Auto Scaling group | Planned |
+| Network across two availability zones | Done |
+| Load balancer and Auto Scaling group | Done |
 | Private PostgreSQL database | Planned |
 | Terraform checks on pull requests | Planned |
 | Storefront on S3 and CloudFront | Planned |
